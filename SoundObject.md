@@ -1,5 +1,3 @@
-
-# SoundObject
 Extended from SceneObject
 
 ### Autoplay : boolean
