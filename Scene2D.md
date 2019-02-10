@@ -1,4 +1,3 @@
-# Scene2D
 Extended from Scene
 
 ### Trans : Transformation
