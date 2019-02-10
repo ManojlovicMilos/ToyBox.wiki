@@ -1,4 +1,3 @@
-# DrawObject
 Extended from SceneObject
 
 Inherited by ImageObject
