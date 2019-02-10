@@ -1,6 +1,3 @@
-
-# Game
-
 ### Name : string
 Name of object.
 
