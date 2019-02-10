@@ -1,5 +1,3 @@
-
-# Scene
 Inherited by Scene2D
 
 ### ID : string
