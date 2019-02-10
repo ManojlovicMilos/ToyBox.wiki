@@ -23,5 +23,3 @@ Returns Game.
 ### AddScene : Function ( Object : SceneObject )
 Adds Scene to this Game list of Scenes.
 Can be later accesed from Data by Scene Name as key.
-
-[Return to Home](https://github.com/ManojlovicMilos/ToyBox/wiki/Home)
